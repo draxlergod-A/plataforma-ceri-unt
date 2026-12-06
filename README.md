@@ -154,4 +154,6 @@ Para dar formato al código antes de subir cambios: `npm.cmd run formato`.
 
 ## Colaboración
 
+Las tareas pendientes del equipo están en **[TAREAS.md](TAREAS.md)**.
+
 Trabaja en una rama, ejecuta `npm.cmd run comprobar` y abre un Pull Request para revisión. No incluyas contraseñas, la carpeta `.ceri/` ni datos de postulantes en el repositorio. Respeta los principios editoriales del CERI: independencia, imparcialidad, fuentes verificables y distinción entre hechos, interpretaciones y escenarios.
